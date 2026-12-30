@@ -11,7 +11,7 @@
 
 Многостраничный тематический интернет-магазин по вселенной **Gravity Falls**, написанный на чистом **HTML5, CSS3 и Vanilla JavaScript** без использования фреймворков.
 
-🔗 **Live Demo:** [Открыть веб-магазин](https://github.io)
+🔗 **Live Demo:** [Открыть веб-магазин](https://ostrovskyiv.github.io/web_shopping_store/)
 
 ---
 
@@ -54,7 +54,7 @@ web_shopping_store/
 
 A multi-page themed e-commerce web store inspired by **Gravity Falls**, built from scratch using pure **HTML5, CSS3, and Vanilla JavaScript** with zero external frameworks.
 
-🔗 **Live Demo:** [Open Web Store](https://github.io)
+🔗 **Live Demo:** [Open Web Store](https://ostrovskyiv.github.io/web_shopping_store/)
 
 ---
 
