@@ -1,109 +1,91 @@
-<!-- -*- coding: utf-8 -*- -->
-# Веб-магазин "Хижина Чудес" (Gravity Falls)
+# 🌲 Mystery Shack — E-Commerce Web Store (Gravity Falls)
 
-## 🌟 О проекте
-Интернет-магазин мистических товаров из вселенной Gravity Falls  
-**Демо:** [https://ostrovskyiv.github.io/web_shopping_store/](https://ostrovskyiv.github.io/web_shopping_store/)
+### 🌍 Language / Язык
 
----
+*Click on a section below to expand it / Нажмите на секцию ниже, чтобы развернуть её*
 
-## 🏗️ Структура проекта
+<details open>
+<summary><strong>[ RU ] РУССКАЯ ВЕРСИЯ — ОБЗОР ПРОЕКТА</strong></summary>
 
-### 🖥️ Frontend
-1. **Главная страница** (`index.html`)
-   - Дневной/ночной режим
-   - Карусель товаров
-   - Интерактивные экспонаты
-   - Информация о сотрудниках
+<br>
 
-2. **Товары** (`shop.html`)
-   - 38 мистических товаров
-   - Экскурсионные туры
-   - Детали товаров в модальных окнах (В стиле "Стэн Пайнс")
+Многостраничный тематический интернет-магазин по вселенной **Gravity Falls**, написанный на чистом **HTML5, CSS3 и Vanilla JavaScript** без использования фреймворков.
 
-3. **Корзина** (`basket.html`)
-   - Корзина для товаров
-   - Форма доставки
-   - Интеграция с картами
-
-4. **Аккаунт** (`account.html`)
-   - Настройка профиля
-   - История заказов и экскурсий
-   
----
-
-## 🛠️ Технологии
-| Категория       | Технологии                          |
-|-----------------|-------------------------------------|
-| Frontend        | HTML5, CSS3, JavaScript             |
-| Дизайн          | Font Awesome                        |
-| Анимации        | CSS-анимации, интерактивные элементы|
-| Интеграции      | Карты                               |
+🔗 **Live Demo:** [Открыть веб-магазин](https://github.io)
 
 ---
 
-## ⚠️ Важная информация
+#### 🛠 Технологический стек
 
-### 📐 Адаптивность
-На данный момент сайт оптимизирован **только для разрешения 2560×1440 пикселей**.
-
-**Для оптимального просмотра рекомендуется:**
-- Использовать монитор с разрешением 2560×1440
-- Установить масштаб браузера на 100%
-- Открывать сайт в полноэкранном режиме
-
-На других разрешениях экрана возможны проблемы с отображением и функциональностью.
-
-### 🔮 Планы на будущее
-- Возможная разработка адаптивной версии для различных разрешений экрана
-- Улучшение пользовательского опыта на мобильных устройствах
+* **Frontend:** HTML5, CSS3 (Keyframe-анимации, `clip-path`), Vanilla JavaScript (ES6+)
+* **Storage:** `localStorage` и `sessionStorage` для хранения корзины, заказов, бронирований и профиля
+* **APIs & Icons:** Яндекс.Карты JavaScript API (геокодирование адресов), `FileReader API`, Font Awesome
 
 ---
 
-## 🎬 Демонстрация функционала
+#### ✨ Ключевая функциональность
 
-### 🌓 Переключение дневного/ночного режима
-<!-- [Здесь будет GIF переключения режимов] -->
-*Плавное переключение между дневной и ночной темами с анимацией элементов*
-
-### 🎠 Анимация карусели товаров
-<!-- [Здесь будет GIF работы карусели] -->
-*Интерактивная карусель с автоматической прокруткой и ручным управлением*
-
-### 🔍 Модальные окна на главной странице
-<!-- [Здесь будет GIF модальных окон] -->
-*Всплывающие окна с дополнительной информацией об экспонатах и сотрудниках*
-
-### 🛍️ Работа с товарами на странице магазина
-<!-- [Здесь будет GIF взаимодействия с товарами] -->
-*Просмотр деталей товаров, добавление в корзину, фильтрация и поиск*
-
-### 🎫 Система экскурсий
-<!-- [Здесь будет GIF бронирования экскурсий] -->
-*Выбор дат, бронирование туров, просмотр доступных экскурсий*
-
-### 🛒 Функционал корзины
-<!-- [Здесь будет GIF работы корзины] -->
-*Добавление/удаление товаров, изменение количества, расчет общей стоимости*
-
-### 🗺️ Интерактивная карта
-<!-- [Здесь будет GIF работы карты] -->
-*Выбор пункта доставки, просмотр маршрутов, определение местоположения*
-
-### 👤 Личный кабинет
-<!-- [Здесь будет GIF работы аккаунта] -->
-*Редактирование профиля, просмотр истории заказов, управление бронированиями*
+* **Главная страница (`index.html`):** плавное переключение дневного и ночного режимов через `clip-path` с полной сменой контента, карусель товаров и интерактивная анимация экспонатов.
+* **Каталог и экскурсии (`shop.html`):** 38 тематических товаров с интерактивным рейтингом, модальными окнами описания и системой бронирования экскурсий с выбором гида, даты и расчётом стоимости.
+* **Корзина и доставка (`basket.html`):** управление количеством товаров, валидация формы заказа и живое геокодирование адреса доставки на Яндекс.Картах с `debounce`.
+* **Личный кабинет (`account.html`):** редактирование профиля, загрузка аватара через `FileReader`, маскирование персональных данных (email/телефон), история заказов и управление активными бронями.
 
 ---
 
-## ✨ Особенности
-- 🔮 Уникальный стиль Gravity Falls
-- 🌗 Дневной/ночной режим
-- 🛒 Функциональная корзина товаров
-- 🎟️ Система бронирования экскурсий
-- 📝 Формы заказов и доставки
+#### 📂 Структура проекта
+
+```text
+web_shopping_store/
+├── index.html      # Главная страница (День/Ночь, карусель, сотрудники)
+├── shop.html       # Каталог товаров и бронирование экскурсий
+├── basket.html     # Корзина, оформление заказа и Яндекс.Карты
+├── account.html    # Личный кабинет, история заказов и броней
+├── css/            # Модульные стили страниц
+├── js/             # Логика (script.js, shop.js, basket.js, account.js)
+└── pictures/       # Графика и иллюстрации
+```
+
+</details>
+
+<details>
+<summary><strong>[ US ] ENGLISH VERSION — PROJECT OVERVIEW</strong></summary>
+
+<br>
+
+A multi-page themed e-commerce web store inspired by **Gravity Falls**, built from scratch using pure **HTML5, CSS3, and Vanilla JavaScript** with zero external frameworks.
+
+🔗 **Live Demo:** [Open Web Store](https://github.io)
 
 ---
 
-## 📝 Примечание
-Данная версия проекта представляет собой **frontend-реализацию** без backend-составляющей. Все данные сохраняются только в течение текущей сессии.
+#### 🛠 Tech Stack
+
+* **Frontend:** HTML5, CSS3 (Keyframe animations, `clip-path`), Vanilla JavaScript (ES6+)
+* **Storage:** `localStorage` & `sessionStorage` for cart state, orders, tour bookings, and user profile
+* **APIs & Icons:** Yandex Maps JS API (live address geocoding), `FileReader API`, Font Awesome
+
+---
+
+#### ✨ Key Features
+
+* **Landing Page (`index.html`):** smooth Day/Night mode transition via CSS `clip-path` with dynamic content switching, product carousel, and animated exhibits.
+* **Catalog & Tours (`shop.html`):** 38 themed products with interactive star ratings, detail modals, and an excursion booking flow with guide selection and dynamic pricing.
+* **Shopping Cart & Delivery (`basket.html`):** item quantity controls, checkout validation, and debounced live address geocoding on Yandex Maps.
+* **User Account (`account.html`):** profile editing, avatar upload via `FileReader`, sensitive data masking (email/phone), order history, and tour booking management.
+
+---
+
+#### 📂 Project Structure
+
+```text
+web_shopping_store/
+├── index.html      # Main page (Day/Night mode, carousel, staff)
+├── shop.html       # Product catalog & tour booking
+├── basket.html     # Cart, checkout form & Yandex Maps integration
+├── account.html    # User profile, orders & booking management
+├── css/            # Modular page stylesheets
+├── js/             # Vanilla JS modules (script.js, shop.js, basket.js, account.js)
+└── pictures/       # Graphic assets
+```
+
+</details>
